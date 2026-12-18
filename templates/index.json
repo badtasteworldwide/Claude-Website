@@ -423,7 +423,7 @@
           "type": "item",
           "settings": {
             "question": "Will this fit my car?",
-            "answer": "<p>We make two sizes: US standard (12″×6″) and US standard flipped (12″×6″, tags on the bottom). Choose your size on the product page. Every frame comes individually bagged.</p>"
+            "answer": "<p>We make three versions: US standard (12″×6″), US standard flipped (12″×6″, tags on the bottom) and motorcycle. Choose your size on the product page. Every frame comes individually bagged.</p>"
           }
         },
         "f3": {
@@ -444,7 +444,7 @@
           "type": "item",
           "settings": {
             "question": "Do you make custom frames?",
-            "answer": "<p>Yes. Minimum order is 5 units for fully custom designs. Email <a href=\"mailto:badtasteworldwide@gmail.com\">badtasteworldwide@gmail.com</a>.</p>"
+            "answer": "<p>Yes, and there’s no minimum: one frame is fine. Send us your own art, logo, photo or idea and we’ll print it on the same frame we sell, in standard, flipped or motorcycle size. Email <a href=\"mailto:badtasteworldwide@gmail.com\">badtasteworldwide@gmail.com</a> with your design, the size you want and how many. We’ll send you a preview to approve before anything prints. Only send art you own or have permission to use. Ordering for a club, shop or car meet? Same email.</p>"
           }
         },
         "f6": {
